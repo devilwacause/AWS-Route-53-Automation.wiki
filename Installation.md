@@ -1,6 +1,10 @@
-# Installation Steps
+1.  Install prerequisites 
+1.  Extract zip on machine.
+1.  Run install.sh
 
-There are multiple ways to install this script and automate this task.
+      **OR**
+
+1.  Install manually
 
 
 

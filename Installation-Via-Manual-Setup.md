@@ -12,7 +12,7 @@
 
 1. Copy Route53 to /usr/local/bin
 
-     `cp ./Route54 /usr/local/bin/`
+     `cp ./Route53 /usr/local/bin/`
 
 Systemd managed
 1. Create the log files
@@ -21,7 +21,7 @@ Systemd managed
 
 1. Copy updateRoute53.service to /etc/system.d/system/
 
-     `cp ./Route54 /etc/system.d/system/`
+     `cp ./Route53 /etc/system.d/system/`
 
 1. Enable the service 
 
